@@ -4,7 +4,7 @@
 - Practice the tools you have already learned
 - Practice using math tools available in C#
   
-## Programming
+
 
 1. First complete the Worksheet for this Lab.
 2. Accept the GitHub Classroom Assignment for the LabLinks to an external site..
